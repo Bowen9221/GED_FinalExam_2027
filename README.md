@@ -1,1 +1,29 @@
-Placeholder README Text
+Things that were implemented
+
+Gameplay
+A simple gameplay system where the player can move freely while the enemies slowly drift towards them
+
+Damage wasn't working and I ran out of time to debug.
+
+Singleton
+A trophy system that collects playtime and sends it into the debug log.
+
+Factory
+A bullet spawner. I know it should be spawning different types of bullets, but for now it only spawns one.
+
+Object Pooling
+This one didn't get fully implemented, but is still there.
+
+Currently the enemies spawn in but are instantly disabled due to it instantly running in Update, To fix this I would ensure that the pool is tied to the enemy health instead of a timer.
+
+
+Things that I had planned
+
+Eventsystem (Singleton + Observer)
+My plan with the event system was to allow for trophies to be earned by score and enemies killed. This would be done by the observer watching how many enemies were killed and sending the amount to the singleton (AKA the listener)
+
+Dirty flag (Checking if enemy was active or not)
+The dirty flag would have been implemented as a way to prevent updates from happening to the enemies that were killed in game. This means no logic would be running until they are reactivated.
+
+Tools used:
+Lecture scripts for programming patterns (...\GED_FinalExam_2027\Assets\Pattern Templates)
