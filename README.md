@@ -27,3 +27,8 @@ The dirty flag would have been implemented as a way to prevent updates from happ
 
 Tools used:
 Lecture scripts for programming patterns (...\GED_FinalExam_2027\Assets\Pattern Templates)
+
+Hierarchy V2 by Ahward: https://assetstore.unity.com/packages/tools/utilities/hierarchy-v2-388428
+Configurable Autosave by Ahmed Afifi: https://assetstore.unity.com/packages/tools/utilities/configurable-autosave-313115
+
+All remaining files in the project were untouched, only added to the project as a "What if I need it" scenario.
