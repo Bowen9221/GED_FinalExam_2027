@@ -33,4 +33,14 @@ Lecture scripts for programming patterns (...\GED_FinalExam_2027\Assets\Pattern 
 Hierarchy V2 by Ahward: https://assetstore.unity.com/packages/tools/utilities/hierarchy-v2-388428
 Configurable Autosave by Ahmed Afifi: https://assetstore.unity.com/packages/tools/utilities/configurable-autosave-313115
 
+PlayerMovements by W.L.O. GAMES: https://assetstore.unity.com/packages/tools/game-toolkits/player-movements-camera-control-and-more-demo-243718
+HealthSystem: https://assetstore.unity.com/packages/tools/game-toolkits/health-system-lite-health-bar-hitbox-248090
+GOAP V3: https://assetstore.unity.com/packages/tools/behavior-ai/goap-v3-302434
+RTween: https://assetstore.unity.com/packages/tools/utilities/rtween-high-performance-tweening-system-346366
+2D Destruction: https://assetstore.unity.com/packages/tools/sprite-management/2d-destruction-pro-lite-411154
+AStar 2D Pathfinding: https://assetstore.unity.com/packages/tools/behavior-ai/astar-2d-grid-pathfinding-250080
+FastScriptReload: https://assetstore.unity.com/packages/tools/utilities/fast-script-reload-239351
+
 All remaining files in the project were untouched, only added to the project as a "What if I need it" scenario.
+
+If I forgot some, please forgive me, I added a lot to try and cover every what if scenario
