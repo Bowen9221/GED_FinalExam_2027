@@ -16,6 +16,8 @@ This one didn't get fully implemented, but is still there.
 
 Currently the enemies spawn in but are instantly disabled due to it instantly running in Update, To fix this I would ensure that the pool is tied to the enemy health instead of a timer.
 
+Plugin/DLL: I used Configurable Autosave as a way to ensure that my project would not get lost should Unity have crashed, and I used HierarchyV2 as an easier way to determine which gameObjects had scripts, which had transforms, and which were just transforms. This made it easier for me to find the scripts that I needed to update without looking through all of the gameObjects.
+
 
 Things that I had planned
 
