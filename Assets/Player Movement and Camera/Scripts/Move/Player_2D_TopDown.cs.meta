@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: bcd4b762303caa54a99be31165d2f536
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Scripts/Move/Player_2D_TopDown.cs
+  uploadId: 694621

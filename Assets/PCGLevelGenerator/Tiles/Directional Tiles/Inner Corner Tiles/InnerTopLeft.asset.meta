@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d0fd5dd7a5e30cc4f9ee8cef9a017e6c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 331115
+  packageName: PCG Level Master
+  packageVersion: 1.0
+  assetPath: Assets/PCGLevelGenerator/Tiles/Directional Tiles/Inner Corner Tiles/InnerTopLeft.asset
+  uploadId: 783408

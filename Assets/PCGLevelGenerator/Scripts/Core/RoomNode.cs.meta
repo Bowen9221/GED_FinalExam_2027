@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 637a4373a19dc954782237acce6d005b
+AssetOrigin:
+  serializedVersion: 1
+  productId: 331115
+  packageName: PCG Level Master
+  packageVersion: 1.0
+  assetPath: Assets/PCGLevelGenerator/Scripts/Core/RoomNode.cs
+  uploadId: 783408

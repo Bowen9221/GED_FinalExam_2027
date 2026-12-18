@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7fab8435b9733f1458bfb91058409fb5
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/Fps/Mpilar.prefab
+  uploadId: 694621

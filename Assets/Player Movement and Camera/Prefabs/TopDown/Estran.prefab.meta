@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0b5ffec49bedd3440958aef936579cc1
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/TopDown/Estran.prefab
+  uploadId: 694621

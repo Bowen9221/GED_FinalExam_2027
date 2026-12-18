@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 17fcf5e854b3eeb48bf0c1bed9e74f27
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 346366
+  packageName: RTween - High Performance Tweening System
+  packageVersion: 2.2.0
+  assetPath: Assets/RTweens/Demo Scenes/Demo2D.unity
+  uploadId: 1013396

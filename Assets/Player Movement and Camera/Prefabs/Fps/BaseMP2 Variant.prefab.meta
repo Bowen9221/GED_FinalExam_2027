@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d27183ba4b0b88d45bdf782b0f1ef4f5
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/Fps/BaseMP2 Variant.prefab
+  uploadId: 694621

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a722c0378e102014a9dfbe64ebc335bf
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 331115
+  packageName: PCG Level Master
+  packageVersion: 1.0
+  assetPath: Assets/PCGLevelGenerator/Prefabs/Enemy.prefab
+  uploadId: 783408

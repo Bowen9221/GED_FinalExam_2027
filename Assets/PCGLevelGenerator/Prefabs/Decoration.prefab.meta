@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 02eddd388e6544a4bb5a808e7b0ee2e2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 331115
+  packageName: PCG Level Master
+  packageVersion: 1.0
+  assetPath: Assets/PCGLevelGenerator/Prefabs/Decoration.prefab
+  uploadId: 783408

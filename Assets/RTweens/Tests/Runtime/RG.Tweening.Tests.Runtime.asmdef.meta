@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: c5e07d56a1b83f4f9e2c3d4a6b8f1504
+AssetOrigin:
+  serializedVersion: 1
+  productId: 346366
+  packageName: RTween - High Performance Tweening System
+  packageVersion: 2.2.0
+  assetPath: Assets/RTweens/Tests/Runtime/RG.Tweening.Tests.Runtime.asmdef
+  uploadId: 1013396

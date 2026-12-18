@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4fad7e5a936cea04aa5c3abf3dce4040
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 411154
+  packageName: 2D Destruction Lite
+  packageVersion: 1.0
+  assetPath: Assets/ERAGANX/2D_Destruction_Pro/Editor/ERAGANX.DestructionPro.Editor.asmdef
+  uploadId: 1004910

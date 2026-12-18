@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 95c58186389b68a44934d657882e314c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 346366
+  packageName: RTween - High Performance Tweening System
+  packageVersion: 2.2.0
+  assetPath: Assets/RTweens/Demo Scenes/Materials/Capsule.mat
+  uploadId: 1013396

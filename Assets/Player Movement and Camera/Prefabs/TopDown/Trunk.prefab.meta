@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 691eb870d67861a4ea025a93da14a798
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/TopDown/Trunk.prefab
+  uploadId: 694621

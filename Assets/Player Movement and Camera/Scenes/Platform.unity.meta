@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: dce18071cd65df24c9996531af2210d4
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Scenes/Platform.unity
+  uploadId: 694621

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b3f750e0b7abc094fa6ac8bed0bd8519
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 331115
+  packageName: PCG Level Master
+  packageVersion: 1.0
+  assetPath: Assets/PCGLevelGenerator/Prefabs/BulletEn.prefab
+  uploadId: 783408

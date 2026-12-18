@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: d19ba5a209644f840909e5aa5c994154
+AssetOrigin:
+  serializedVersion: 1
+  productId: 331115
+  packageName: PCG Level Master
+  packageVersion: 1.0
+  assetPath: Assets/PCGLevelGenerator/Scripts/Core/EnemyAI.cs
+  uploadId: 783408

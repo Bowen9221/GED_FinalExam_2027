@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e2583a492e57be54cb6480d3f33f6379
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 346366
+  packageName: RTween - High Performance Tweening System
+  packageVersion: 2.2.0
+  assetPath: Assets/RTweens/Demo Scenes/Materials/Sphere.mat
+  uploadId: 1013396

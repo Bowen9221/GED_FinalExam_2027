@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 3fe5d80a882bb3748987f9d5a291203e
+AssetOrigin:
+  serializedVersion: 1
+  productId: 331115
+  packageName: PCG Level Master
+  packageVersion: 1.0
+  assetPath: Assets/PCGLevelGenerator/Scripts/Core/CameraFollow.cs
+  uploadId: 783408

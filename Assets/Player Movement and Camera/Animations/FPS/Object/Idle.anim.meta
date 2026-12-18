@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1870020fd0265694e972b88909ea57f8
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Animations/FPS/Object/Idle.anim
+  uploadId: 694621

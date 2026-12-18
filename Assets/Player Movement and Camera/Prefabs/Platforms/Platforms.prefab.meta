@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1be8e00ec4d240d44afafc528a46c8bd
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/Platforms/Platforms.prefab
+  uploadId: 694621

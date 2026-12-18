@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3145c34b7f88b4e4e8cccd8d0a6226c5
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Scenes/TPS.unity
+  uploadId: 694621

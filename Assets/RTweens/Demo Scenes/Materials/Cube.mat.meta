@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b43a37aeb1e3e264396f655cb4ffd3e1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 346366
+  packageName: RTween - High Performance Tweening System
+  packageVersion: 2.2.0
+  assetPath: Assets/RTweens/Demo Scenes/Materials/Cube.mat
+  uploadId: 1013396

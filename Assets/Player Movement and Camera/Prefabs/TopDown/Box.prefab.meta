@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 280540b7a95962246a8e2c3b3714f53a
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/TopDown/Box.prefab
+  uploadId: 694621

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 79ef99b9ab0c71f4e95d62bb1a835361
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Animators/Platform.controller
+  uploadId: 694621

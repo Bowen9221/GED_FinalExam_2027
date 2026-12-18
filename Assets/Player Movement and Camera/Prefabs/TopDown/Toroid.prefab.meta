@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 064c0833d6a1ee042ba133986ad97fca
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/TopDown/Toroid.prefab
+  uploadId: 694621

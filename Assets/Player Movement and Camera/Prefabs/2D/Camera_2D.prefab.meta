@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 979702ff41581be499002d267aa7c669
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/2D/Camera_2D.prefab
+  uploadId: 694621

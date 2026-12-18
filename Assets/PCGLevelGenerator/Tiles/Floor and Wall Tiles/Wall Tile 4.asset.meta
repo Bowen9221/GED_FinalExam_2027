@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0715e5dc9684cb14ab6e49b4cd73e011
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 331115
+  packageName: PCG Level Master
+  packageVersion: 1.0
+  assetPath: Assets/PCGLevelGenerator/Tiles/Floor and Wall Tiles/Wall Tile 4.asset
+  uploadId: 783408

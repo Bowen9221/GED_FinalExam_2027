@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: afc01c8d949d6394a832410dde755954
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/TPS/3P_Ok.prefab
+  uploadId: 694621

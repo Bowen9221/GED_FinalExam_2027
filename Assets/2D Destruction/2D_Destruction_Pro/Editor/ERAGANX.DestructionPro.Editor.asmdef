@@ -1,0 +1,6 @@
+{
+    "name": "ERAGANX.DestructionPro.Editor",
+    "rootNamespace": "ERAGANX.DestructionPro.EditorScripts",
+    "references": ["ERAGANX.DestructionPro"],
+    "includePlatforms": ["Editor"]
+}

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f34bd76d16eada7448e4e26755b0e4a9
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/2D_TopDown/Ob.prefab
+  uploadId: 694621

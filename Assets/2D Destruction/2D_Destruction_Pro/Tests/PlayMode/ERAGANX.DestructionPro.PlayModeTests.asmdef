@@ -1,0 +1,5 @@
+{
+    "name": "ERAGANX.DestructionPro.PlayModeTests",
+    "references": ["ERAGANX.DestructionPro"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}

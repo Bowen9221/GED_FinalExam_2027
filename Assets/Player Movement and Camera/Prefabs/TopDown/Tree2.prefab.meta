@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8e9abd4ef9ce76d4cb1ba64381c7828c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/TopDown/Tree2.prefab
+  uploadId: 694621

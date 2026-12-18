@@ -1,0 +1,571 @@
+fileFormatVersion: 2
+guid: 1bc26f09956f75d458654ae2549b081d
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Calca ou pele
+    second: {fileID: 2100000, guid: 23bb9bc31efc63b4ba599be956b855d9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Camisa
+    second: {fileID: 2100000, guid: cdf159fec3c2d8647a339994f29144d4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Manga ou pele
+    second: {fileID: 2100000, guid: cdf159fec3c2d8647a339994f29144d4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mao ou Luva
+    second: {fileID: 2100000, guid: cdf159fec3c2d8647a339994f29144d4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OLhos
+    second: {fileID: 2100000, guid: 1cc7116b2b07f1b49b47c1be86ea7b29, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pele
+    second: {fileID: 2100000, guid: cdf159fec3c2d8647a339994f29144d4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Sapato
+    second: {fileID: 2100000, guid: 1cc7116b2b07f1b49b47c1be86ea7b29, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Short
+    second: {fileID: 2100000, guid: 23bb9bc31efc63b4ba599be956b855d9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: area pescoco
+    second: {fileID: 2100000, guid: cdf159fec3c2d8647a339994f29144d4, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 1
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Idle
+      takeName: "Arma\xE7\xE3o|Idle"
+      internalID: 6180333109987246085
+      firstFrame: 0
+      lastFrame: 23
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Run
+      takeName: "Arma\xE7\xE3o|Run"
+      internalID: -2062190969754194073
+      firstFrame: 0
+      lastFrame: 11
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Walk
+      takeName: "Arma\xE7\xE3o|Walk"
+      internalID: -6676902739743589993
+      firstFrame: 0
+      lastFrame: 23
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Jump
+      takeName: "Arma\xE7\xE3o|Jump"
+      internalID: 6056272337792820104
+      firstFrame: 0
+      lastFrame: 23
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: IdleCrouched
+      takeName: "Arma\xE7\xE3o|IdleCrouched"
+      internalID: 1413516736003701986
+      firstFrame: 0
+      lastFrame: 23
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: WalkCrouched
+      takeName: "Arma\xE7\xE3o|WalkCrouched"
+      internalID: -2245097292608077889
+      firstFrame: 0
+      lastFrame: 23
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Down
+      takeName: "Arma\xE7\xE3o|Down"
+      internalID: 7815186679503235158
+      firstFrame: 0
+      lastFrame: 12
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Jump2
+      takeName: "Arma\xE7\xE3o|Jump2"
+      internalID: -8145919062947938018
+      firstFrame: 0
+      lastFrame: 23
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 0.4
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: Person(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: "Arma\xE7\xE3o"
+      parentName: Person(Clone)
+      position: {x: -0.000040245057, y: 0.06486918, z: -0.007593245}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 354.11182, y: 354.11182, z: 354.11182}
+    - name: Espinha1
+      parentName: "Arma\xE7\xE3o"
+      position: {x: -0.000021312137, y: 0.000025974201, z: 0.0019758893}
+      rotation: {x: 0.72383976, y: 0.0022307874, z: -0.0022675842, w: 0.68996084}
+      scale: {x: 0.9999998, y: 0.9999998, z: 0.99999976}
+    - name: Espinha2
+      parentName: Espinha1
+      position: {x: 1.0208578e-13, y: 0.0005422856, z: 2.63125e-12}
+      rotation: {x: -0.023955911, y: 0.000025902526, z: 0.003180831, w: 0.999708}
+      scale: {x: 1, y: 0.99999994, z: 0.9999998}
+    - name: Espinha3
+      parentName: Espinha2
+      position: {x: -3.395903e-12, y: 0.0007766019, z: 2.6367799e-19}
+      rotation: {x: -0.00000003352761, y: 0.000000020241712, z: -0.012192402, w: 0.9999257}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1.0000001}
+    - name: "Pesco\xE7o"
+      parentName: Espinha3
+      position: {x: -1.047738e-12, y: 0.00030047313, z: -1.467004e-12}
+      rotation: {x: 0.000000033528497, y: -0.000000020314467, z: 0.012192405, w: 0.9999257}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1.0000005}
+    - name: "Cabe\xE7a"
+      parentName: "Pesco\xE7o"
+      position: {x: 4.6173113e-13, y: 0.00025642532, z: 2.5201065e-14}
+      rotation: {x: -0, y: 1.4550139e-11, z: 6.806257e-16, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999976}
+    - name: "Cabe\xE7a_end"
+      parentName: "Cabe\xE7a"
+      position: {x: 5.1124973e-13, y: 0.0015019191, z: 5.774917e-11}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: "Cabe\xE7a_end_end"
+      parentName: "Cabe\xE7a_end"
+      position: {x: -0, y: 0.0015019191, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuaseEspinhaE1
+      parentName: Espinha2
+      position: {x: -0.0002122922, y: 0.0005551794, z: -0.00000032523377}
+      rotation: {x: 0.000000109896064, y: -0.00000004138201, z: 0.61855483, w: 0.7857416}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1}
+    - name: OnbroE1
+      parentName: QuaseEspinhaE1
+      position: {x: -7.194467e-11, y: 0.00036590282, z: -9.714434e-13}
+      rotation: {x: -0.006417763, y: -0.00087409676, z: 0.13905856, w: 0.990263}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1}
+    - name: MuchE1
+      parentName: OnbroE1
+      position: {x: -1.466833e-11, y: 0.00025869085, z: -3.877652e-12}
+      rotation: {x: 0.018723436, y: 0.024045026, z: -0.07670898, w: 0.9965877}
+      scale: {x: 0.99999976, y: 0.99999934, z: 0.9999996}
+    - name: "AnteBra\xE7oE1"
+      parentName: MuchE1
+      position: {x: -7.450581e-11, y: 0.0009114792, z: -2.9802324e-11}
+      rotation: {x: -0.0045014475, y: -0.0022911055, z: 0.015615189, w: 0.99986535}
+      scale: {x: 0.9999995, y: 0.9999998, z: 0.99999964}
+    - name: "AnteBra\xE7oE1.002"
+      parentName: "AnteBra\xE7oE1"
+      position: {x: 1.6391279e-10, y: 0.0009957576, z: 1.4901162e-10}
+      rotation: {x: -0.014315352, y: -0.0016693518, z: -0.01927586, w: 0.9997103}
+      scale: {x: 1.0000007, y: 1.0000001, z: 1.0000006}
+    - name: "AnteBra\xE7oE1.002_end"
+      parentName: "AnteBra\xE7oE1.002"
+      position: {x: -2.9802324e-11, y: 0.0005199087, z: 0}
+      rotation: {x: 0.000000078231075, y: 0.00000035495023, z: 0.0000002383112, w: 1}
+      scale: {x: 0.9999994, y: 0.9999997, z: 0.9999996}
+    - name: "AnteBra\xE7oE1.002_end_end"
+      parentName: "AnteBra\xE7oE1.002_end"
+      position: {x: -0, y: 0.00051990844, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: QuaseEspinhaE1.001
+      parentName: Espinha2
+      position: {x: 0.00025749623, y: 0.0005551794, z: -0.00000032534322}
+      rotation: {x: -0.0000001490116, y: -0.000000008269125, z: -0.6185548, w: 0.7857417}
+      scale: {x: 1.0000004, y: 1.0000004, z: 1.0000001}
+    - name: OnbroE1.001
+      parentName: QuaseEspinhaE1.001
+      position: {x: 2.4214387e-11, y: 0.0003659027, z: -5.8946095e-12}
+      rotation: {x: -0.0000001273913, y: -0.00000035570667, z: -0.10147929, w: 0.9948377}
+      scale: {x: 0.9999998, y: 1.0000001, z: 1}
+    - name: MuchE1.001
+      parentName: OnbroE1.001
+      position: {x: 9.8953026e-11, y: 0.0002586911, z: -4.9502377e-12}
+      rotation: {x: 0.008484424, y: -0.076275475, z: 0.020805858, w: 0.9968336}
+      scale: {x: 1.0000002, y: 0.99999976, z: 1.0000001}
+    - name: "AnteBra\xE7oE1.001"
+      parentName: MuchE1.001
+      position: {x: 2.384186e-10, y: 0.0009114793, z: -5.960465e-11}
+      rotation: {x: -0.0021446904, y: -0.02380253, z: -0.0025617445, w: 0.99971116}
+      scale: {x: 1.0000004, y: 0.99999994, z: 1.0000002}
+    - name: "AnteBra\xE7oE1.003"
+      parentName: "AnteBra\xE7oE1.001"
+      position: {x: -5.960465e-11, y: 0.0009957576, z: -1.192093e-10}
+      rotation: {x: -0.011124293, y: 0.0016686206, z: 0.021277308, w: 0.9997104}
+      scale: {x: 1.0000002, y: 1, z: 1.0000002}
+    - name: "AnteBra\xE7oE1.003_end"
+      parentName: "AnteBra\xE7oE1.003"
+      position: {x: -2.9802324e-11, y: 0.00051990873, z: 8.940697e-11}
+      rotation: {x: -0, y: -0, z: -8.931237e-10, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000002}
+    - name: "AnteBra\xE7oE1.003_end_end"
+      parentName: "AnteBra\xE7oE1.003_end"
+      position: {x: -0, y: 0.00051990844, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PernaD1
+      parentName: Espinha1
+      position: {x: 0.0005858816, y: -0.00023351127, z: -0.000010323789}
+      rotation: {x: 0.0036703087, y: -0.031275045, z: 0.9929818, w: -0.11399887}
+      scale: {x: 0.9999946, y: 0.9999998, z: 0.9999993}
+    - name: CoxaD1
+      parentName: PernaD1
+      position: {x: 2.9511286e-11, y: 0.00037627833, z: -9.313226e-13}
+      rotation: {x: 0.18754137, y: -0.009761036, z: -0.041715678, w: 0.98132193}
+      scale: {x: 1.0000006, y: 1.0000007, z: 0.99999964}
+    - name: CanelaD1
+      parentName: CoxaD1
+      position: {x: -4.656613e-11, y: 0.0006937733, z: -2.0489098e-11}
+      rotation: {x: -0.24812354, y: -0.0017034493, z: -0.03137828, w: 0.9682186}
+      scale: {x: 0.9999998, y: 0.9999996, z: 1.0000002}
+    - name: "P\xE9D1"
+      parentName: CanelaD1
+      position: {x: -1.1175871e-10, y: 0.00069468765, z: -7.078052e-11}
+      rotation: {x: 0.760212, y: 0.0009813544, z: -0.006843487, w: 0.6496383}
+      scale: {x: 1.0000002, y: 0.9999998, z: 0.9999998}
+    - name: "P\xE9D1_end"
+      parentName: "P\xE9D1"
+      position: {x: -9.965152e-11, y: 0.00038681438, z: 1.6763807e-10}
+      rotation: {x: -0, y: -5.8207647e-11, z: -0, w: 1}
+      scale: {x: 1.0000004, y: 1, z: 1.0000001}
+    - name: "P\xE9D1_end_end"
+      parentName: "P\xE9D1_end"
+      position: {x: -0, y: 0.00038681418, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: PernaD1.001
+      parentName: Espinha1
+      position: {x: -0.00054001814, y: -0.00024067062, z: -0.000010093622}
+      rotation: {x: 0.010811713, y: -0.032797113, z: 0.99363387, w: 0.10723508}
+      scale: {x: 0.9999947, y: 1.0000002, z: 0.9999993}
+    - name: CoxaD1.001
+      parentName: PernaD1.001
+      position: {x: -1.769513e-11, y: 0.0003762782, z: -2.7939678e-11}
+      rotation: {x: 0.18666317, y: 0.057306036, z: 0.045483842, w: 0.9796959}
+      scale: {x: 1, y: 1.0000002, z: 1.0000001}
+    - name: CanelaD1.001
+      parentName: CoxaD1.001
+      position: {x: 5.2154066e-11, y: 0.00069377327, z: 8.7544326e-11}
+      rotation: {x: -0.24849683, y: -0.052591898, z: 0.02827011, w: 0.96679074}
+      scale: {x: 1.0000002, y: 0.99999934, z: 1.0000001}
+    - name: "P\xE9D1.001"
+      parentName: CanelaD1.001
+      position: {x: 5.6006685e-11, y: 0.0006946873, z: 1.769513e-10}
+      rotation: {x: 0.759217, y: 0.055169616, z: 0.03947793, w: 0.6472923}
+      scale: {x: 0.9999997, y: 1.0000004, z: 1.0000001}
+    - name: "P\xE9D1.001_end"
+      parentName: "P\xE9D1.001"
+      position: {x: 5.2154066e-11, y: 0.00038681427, z: -6.705523e-11}
+      rotation: {x: 0.00000011920926, y: -0.00000027939672, z: -0.0000000037252894,
+        w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: "P\xE9D1.001_end_end"
+      parentName: "P\xE9D1.001_end"
+      position: {x: -0, y: 0.00038681418, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Cube.001
+      parentName: Person(Clone)
+      position: {x: -0.000000027360512, y: 0.14219792, z: -0.0000000170688}
+      rotation: {x: -0.7071068, y: 0.0000000010764563, z: 0.0000000022286681, w: 0.7071067}
+      scale: {x: 100, y: 99.999985, z: 99.99998}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 0.4
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Mods/Person.fbx
+  uploadId: 694621

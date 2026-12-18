@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 9f2dbac8ff24ad040baa8a26f0fec3c0
+AssetOrigin:
+  serializedVersion: 1
+  productId: 331115
+  packageName: PCG Level Master
+  packageVersion: 1.0
+  assetPath: Assets/PCGLevelGenerator/Scripts/Core/LevelGenerationTypes.cs
+  uploadId: 783408

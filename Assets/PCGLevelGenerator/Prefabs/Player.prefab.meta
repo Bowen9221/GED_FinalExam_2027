@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 233e123314ae4e948bcc465afc76dfb9
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 331115
+  packageName: PCG Level Master
+  packageVersion: 1.0
+  assetPath: Assets/PCGLevelGenerator/Prefabs/Player.prefab
+  uploadId: 783408

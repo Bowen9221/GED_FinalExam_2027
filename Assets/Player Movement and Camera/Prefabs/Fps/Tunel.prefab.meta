@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e2df911ce6771364abab40a720044e3c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/Fps/Tunel.prefab
+  uploadId: 694621

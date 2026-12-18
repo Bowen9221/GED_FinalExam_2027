@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2da35f1062f7bf641b7b76826a96fa49
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/Fps/Map.prefab
+  uploadId: 694621

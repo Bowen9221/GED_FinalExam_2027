@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4da2a34fa718e31468c76cd54bbb556c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/Universal/Reset.prefab
+  uploadId: 694621

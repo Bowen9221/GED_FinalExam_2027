@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e4808451890a5b94daf38c184dfaf3b4
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 331115
+  packageName: PCG Level Master
+  packageVersion: 1.0
+  assetPath: Assets/PCGLevelGenerator/Prefabs/Room Templates/SmallClassRoom.prefab
+  uploadId: 783408

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 6b965f99ea4d44fd88afbc219dce7390
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 411154
+  packageName: 2D Destruction Lite
+  packageVersion: 1.0
+  assetPath: Assets/ERAGANX/2D_Destruction_Pro/Tests/PlayMode/PolygonLifecycleRegressionTests.cs
+  uploadId: 1004910

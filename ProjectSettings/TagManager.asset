@@ -2,16 +2,20 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
-  tags: []
+  serializedVersion: 3
+  tags:
+  - Decoration
+  - PlayerBullet
+  - Enemy
+  - Bullet
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Player
   - Water
   - UI
-  - 
+  - Enemy
   - 
   - 
   - 
@@ -41,3 +45,20 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Ground
+    uniqueID: 2024493761
+    locked: 0
+  - name: Walls
+    uniqueID: 593505845
+    locked: 0
+  - name: Decors
+    uniqueID: 0
+    locked: 0
+  - name: Player
+    uniqueID: 1875862075
+    locked: 0
+  - name: UI
+    uniqueID: 0
+    locked: 0
+  m_RenderingLayers:
+  - Default

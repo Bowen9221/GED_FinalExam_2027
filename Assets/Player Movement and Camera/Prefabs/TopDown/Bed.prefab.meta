@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 021ddff5d9cc0e74a844baaba78f3290
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/TopDown/Bed.prefab
+  uploadId: 694621

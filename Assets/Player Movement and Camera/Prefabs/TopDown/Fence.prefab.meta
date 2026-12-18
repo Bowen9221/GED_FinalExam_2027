@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 565d1e903328b994ab039320aa8b27d2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/TopDown/Fence.prefab
+  uploadId: 694621

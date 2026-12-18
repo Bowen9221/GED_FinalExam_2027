@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c22c6982fee997943b79ff7a1d3e97e0
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/TopDown/Island.prefab
+  uploadId: 694621

@@ -1,0 +1,19 @@
+{
+    "name": "RG.Tweening.Editor",
+    "rootNamespace": "RG.Tweening.Editor",
+    "references": [
+        "RG.Tweening.Runtime",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

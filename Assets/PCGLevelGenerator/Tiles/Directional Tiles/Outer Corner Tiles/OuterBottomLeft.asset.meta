@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 75189a1880db3914bb987fb775bffc6b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 331115
+  packageName: PCG Level Master
+  packageVersion: 1.0
+  assetPath: Assets/PCGLevelGenerator/Tiles/Directional Tiles/Outer Corner Tiles/OuterBottomLeft.asset
+  uploadId: 783408

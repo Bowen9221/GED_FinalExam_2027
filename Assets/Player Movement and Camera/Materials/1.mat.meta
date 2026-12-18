@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: dd05aa41600beea4dbe8d74a55e00f0a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Materials/1.mat
+  uploadId: 694621

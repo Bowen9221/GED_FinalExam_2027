@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 8d24f6a1c0b34e6f9a1d7e5b2c80349b
+AssetOrigin:
+  serializedVersion: 1
+  productId: 346366
+  packageName: RTween - High Performance Tweening System
+  packageVersion: 2.2.0
+  assetPath: Assets/RTweens/Runtime/Core/RTweenDiagnostics.cs
+  uploadId: 1013396

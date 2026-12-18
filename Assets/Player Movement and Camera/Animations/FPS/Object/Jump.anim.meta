@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3cac74b22983fd142a47a260fb45ebc4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Animations/FPS/Object/Jump.anim
+  uploadId: 694621

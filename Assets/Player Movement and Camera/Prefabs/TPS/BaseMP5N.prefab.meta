@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 311e1b551f3ce8d45845016ca09606f3
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/TPS/BaseMP5N.prefab
+  uploadId: 694621

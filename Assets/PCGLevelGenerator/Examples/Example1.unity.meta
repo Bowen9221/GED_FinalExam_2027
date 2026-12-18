@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 22ac853a33d1a5b49ac49aa5d0f0913a
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 331115
+  packageName: PCG Level Master
+  packageVersion: 1.0
+  assetPath: Assets/PCGLevelGenerator/Examples/Example1.unity
+  uploadId: 783408

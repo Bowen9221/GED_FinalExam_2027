@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 84262ba46be85cc4dbe831d34b6bbcb6
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/TPS/RampS.prefab
+  uploadId: 694621

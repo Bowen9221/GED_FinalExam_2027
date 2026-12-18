@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 066de937959aba54a9923c91390a0223
+AssetOrigin:
+  serializedVersion: 1
+  productId: 331115
+  packageName: PCG Level Master
+  packageVersion: 1.0
+  assetPath: Assets/PCGLevelGenerator/Scripts/Core/GameInstructions.cs
+  uploadId: 783408

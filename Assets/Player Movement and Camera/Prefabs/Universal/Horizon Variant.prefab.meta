@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2aee146b8fbd5064f8aee09ddc7cc706
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/Universal/Horizon Variant.prefab
+  uploadId: 694621

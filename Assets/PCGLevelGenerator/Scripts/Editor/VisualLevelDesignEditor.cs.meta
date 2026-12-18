@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: a5bea9a866ed28946a948f8ace4cb348
+AssetOrigin:
+  serializedVersion: 1
+  productId: 331115
+  packageName: PCG Level Master
+  packageVersion: 1.0
+  assetPath: Assets/PCGLevelGenerator/Scripts/Editor/VisualLevelDesignEditor.cs
+  uploadId: 783408

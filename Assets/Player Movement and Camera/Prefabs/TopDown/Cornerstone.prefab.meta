@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3533787bda780a8449063d68f45c22c5
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/TopDown/Cornerstone.prefab
+  uploadId: 694621

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3e4a55e65242f2544b300be914694f2a
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/Fps/Fps_Ok.prefab
+  uploadId: 694621

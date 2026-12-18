@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: e585dfa1f76f93c459d646f54f9f8c41
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 331115
+  packageName: PCG Level Master
+  packageVersion: 1.0
+  assetPath: Assets/PCGLevelGenerator/Tiles/Directional Tiles/Basic Wall Directions/Right
+    Wall Tile.asset
+  uploadId: 783408

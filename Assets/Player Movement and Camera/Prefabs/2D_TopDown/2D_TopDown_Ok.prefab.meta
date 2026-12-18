@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b5c0e9e3e1cdf5147a8108e6406a9cbe
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/2D_TopDown/2D_TopDown_Ok.prefab
+  uploadId: 694621

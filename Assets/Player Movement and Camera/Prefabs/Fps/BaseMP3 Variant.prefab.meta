@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d2dd9f8a052a4d847a5061b94970d317
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/Fps/BaseMP3 Variant.prefab
+  uploadId: 694621

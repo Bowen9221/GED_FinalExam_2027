@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 657c56439889a914bafb087975248973
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Animators/TopDown.controller
+  uploadId: 694621

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0eca01e287d04ee4fb6cd23eff778d17
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Scenes/TopDown.unity
+  uploadId: 694621

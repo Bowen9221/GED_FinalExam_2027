@@ -1,0 +1,6 @@
+{
+    "name": "ERAGANX.DestructionPro.Tests",
+    "references": ["ERAGANX.DestructionPro", "ERAGANX.DestructionPro.Editor"],
+    "includePlatforms": ["Editor"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}

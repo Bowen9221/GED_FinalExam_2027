@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1e5f4e0f6abe6044b8b396f11071a7e2
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Animations/FPS/Object/Run.anim
+  uploadId: 694621

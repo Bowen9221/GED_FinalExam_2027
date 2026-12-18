@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 433188e6428314145a00263a55488f31
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/Fps/Escad.prefab
+  uploadId: 694621

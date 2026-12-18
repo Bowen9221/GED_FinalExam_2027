@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: dde2c204afdbb9a49b0c45a55ac5cdd3
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 331115
+  packageName: PCG Level Master
+  packageVersion: 1.0
+  assetPath: Assets/PCGLevelGenerator/Prefabs/Room Templates/BossRoom.prefab
+  uploadId: 783408

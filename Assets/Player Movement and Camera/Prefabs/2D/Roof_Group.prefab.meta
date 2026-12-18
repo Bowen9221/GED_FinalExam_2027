@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: fb0724c5a9c16204288895ef6b9cf316
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/2D/Roof_Group.prefab
+  uploadId: 694621

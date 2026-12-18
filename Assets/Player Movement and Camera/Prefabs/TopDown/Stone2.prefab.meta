@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: da4616c80017e2a4bad4b1dfc7078943
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/TopDown/Stone2.prefab
+  uploadId: 694621

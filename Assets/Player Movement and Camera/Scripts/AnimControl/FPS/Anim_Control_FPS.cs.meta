@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 8c89a39a6cf332b48ad55576542702ec
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Scripts/AnimControl/FPS/Anim_Control_FPS.cs
+  uploadId: 694621

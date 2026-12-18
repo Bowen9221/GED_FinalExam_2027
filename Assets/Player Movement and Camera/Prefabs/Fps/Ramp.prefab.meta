@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0b2e560eec8526346bad1b1de92d15c3
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 243718
+  packageName: Player Movements, Camera Control and More
+  packageVersion: 5.0
+  assetPath: Assets/Player Movement and Camera/Prefabs/Fps/Ramp.prefab
+  uploadId: 694621
